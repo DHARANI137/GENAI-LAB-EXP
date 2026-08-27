@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+env/
+venv/
+ENV/
+results/
+fine_tuned_distilbert_imdb/
+*.png
+*.mp3
+.ipynb_checkpoints/
